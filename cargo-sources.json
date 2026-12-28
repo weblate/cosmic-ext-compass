@@ -14,8 +14,8 @@
     {
         "type": "git",
         "url": "https://github.com/pop-os/libcosmic",
-        "commit": "6486379cdc4ac29d106dc6e4fef090a0ac1e0c2c",
-        "dest": "flatpak-cargo/git/libcosmic-6486379"
+        "commit": "ea55b4848667f4ade977f81b302cf72e6a99e9b4",
+        "dest": "flatpak-cargo/git/libcosmic-ea55b48"
     },
     {
         "type": "git",
@@ -32,20 +32,20 @@
     {
         "type": "git",
         "url": "https://github.com/pop-os/freedesktop-icons",
-        "commit": "ab4c57b8e416c6af9297cb04d101889896fd9a92",
-        "dest": "flatpak-cargo/git/freedesktop-icons-ab4c57b"
+        "commit": "a06777ce761ee553546df64c0f3ac09234c907e5",
+        "dest": "flatpak-cargo/git/freedesktop-icons-a06777c"
     },
     {
         "type": "git",
         "url": "https://github.com/pop-os/cosmic-settings-daemon",
-        "commit": "ce59aedbff6b427094cfee094d9baaf76263967a",
-        "dest": "flatpak-cargo/git/cosmic-settings-daemon-ce59aed"
+        "commit": "a07777a73e48a994dbfedc81ce9645764187014d",
+        "dest": "flatpak-cargo/git/cosmic-settings-daemon-a07777a"
     },
     {
         "type": "git",
         "url": "https://github.com/pop-os/dbus-settings-bindings",
-        "commit": "6ccc9fbf034220f0142bc907a7d7513b49aba0e1",
-        "dest": "flatpak-cargo/git/dbus-settings-bindings-6ccc9fb"
+        "commit": "895b6a1015cd82f1f78de4f766584c0f3cbe8200",
+        "dest": "flatpak-cargo/git/dbus-settings-bindings-895b6a1"
     },
     {
         "type": "git",
@@ -972,7 +972,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/build_helpers\" \"cargo/vendor/build_helpers\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/build_helpers\" \"cargo/vendor/build_helpers\""
         ]
     },
     {
@@ -1517,7 +1517,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/cosmic-config\" \"cargo/vendor/cosmic-config\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/cosmic-config\" \"cargo/vendor/cosmic-config\""
         ]
     },
     {
@@ -1535,7 +1535,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/cosmic-config-derive\" \"cargo/vendor/cosmic-config-derive\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/cosmic-config-derive\" \"cargo/vendor/cosmic-config-derive\""
         ]
     },
     {
@@ -1553,7 +1553,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/freedesktop-icons-ab4c57b/.\" \"cargo/vendor/cosmic-freedesktop-icons\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/freedesktop-icons-a06777c/.\" \"cargo/vendor/cosmic-freedesktop-icons\""
         ]
     },
     {
@@ -1571,7 +1571,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/cosmic-launch\" \"cargo/vendor/cosmic-launch\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/cosmic-launch\" \"cargo/vendor/cosmic-launch\""
         ]
     },
     {
@@ -1607,7 +1607,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/cosmic-settings-daemon-ce59aed/config\" \"cargo/vendor/cosmic-settings-config\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/cosmic-settings-daemon-a07777a/config\" \"cargo/vendor/cosmic-settings-config\""
         ]
     },
     {
@@ -1625,7 +1625,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/dbus-settings-bindings-6ccc9fb/cosmic-settings-daemon\" \"cargo/vendor/cosmic-settings-daemon-zbus\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/dbus-settings-bindings-895b6a1/cosmic-settings-daemon\" \"cargo/vendor/cosmic-settings-daemon-zbus\""
         ]
     },
     {
@@ -1656,7 +1656,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/cosmic-theme\" \"cargo/vendor/cosmic-theme\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/cosmic-theme\" \"cargo/vendor/cosmic-theme\""
         ]
     },
     {
@@ -3340,7 +3340,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced\" \"cargo/vendor/iced\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced\" \"cargo/vendor/iced\""
         ]
     },
     {
@@ -3358,7 +3358,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/accessibility\" \"cargo/vendor/iced_accessibility\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/accessibility\" \"cargo/vendor/iced_accessibility\""
         ]
     },
     {
@@ -3376,7 +3376,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/core\" \"cargo/vendor/iced_core\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/core\" \"cargo/vendor/iced_core\""
         ]
     },
     {
@@ -3394,7 +3394,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/debug\" \"cargo/vendor/iced_debug\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/debug\" \"cargo/vendor/iced_debug\""
         ]
     },
     {
@@ -3412,7 +3412,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/futures\" \"cargo/vendor/iced_futures\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/futures\" \"cargo/vendor/iced_futures\""
         ]
     },
     {
@@ -3430,7 +3430,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/graphics\" \"cargo/vendor/iced_graphics\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/graphics\" \"cargo/vendor/iced_graphics\""
         ]
     },
     {
@@ -3448,7 +3448,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/program\" \"cargo/vendor/iced_program\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/program\" \"cargo/vendor/iced_program\""
         ]
     },
     {
@@ -3466,7 +3466,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/renderer\" \"cargo/vendor/iced_renderer\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/renderer\" \"cargo/vendor/iced_renderer\""
         ]
     },
     {
@@ -3484,7 +3484,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/runtime\" \"cargo/vendor/iced_runtime\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/runtime\" \"cargo/vendor/iced_runtime\""
         ]
     },
     {
@@ -3502,7 +3502,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/tiny_skia\" \"cargo/vendor/iced_tiny_skia\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/tiny_skia\" \"cargo/vendor/iced_tiny_skia\""
         ]
     },
     {
@@ -3520,7 +3520,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/wgpu\" \"cargo/vendor/iced_wgpu\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/wgpu\" \"cargo/vendor/iced_wgpu\""
         ]
     },
     {
@@ -3538,7 +3538,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/widget\" \"cargo/vendor/iced_widget\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/widget\" \"cargo/vendor/iced_widget\""
         ]
     },
     {
@@ -3556,7 +3556,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/iced/winit\" \"cargo/vendor/iced_winit\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/iced/winit\" \"cargo/vendor/iced_winit\""
         ]
     },
     {
@@ -4250,7 +4250,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-6486379/.\" \"cargo/vendor/libcosmic\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/libcosmic-ea55b48/.\" \"cargo/vendor/libcosmic\""
         ]
     },
     {
@@ -6600,40 +6600,40 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/serde/serde-1.0.229.crate",
-        "sha256": "4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba",
-        "dest": "cargo/vendor/serde-1.0.229"
+        "url": "https://static.crates.io/crates/serde/serde-1.0.230.crate",
+        "sha256": "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9",
+        "dest": "cargo/vendor/serde-1.0.230"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"4148590afebada386688f18773da617792bf2ef03ffc1e4cbd2b1d45b023e0ba\", \"files\": {}}",
-        "dest": "cargo/vendor/serde-1.0.229",
+        "contents": "{\"package\": \"8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9\", \"files\": {}}",
+        "dest": "cargo/vendor/serde-1.0.230",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/serde_core/serde_core-1.0.229.crate",
-        "sha256": "67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48",
-        "dest": "cargo/vendor/serde_core-1.0.229"
+        "url": "https://static.crates.io/crates/serde_core/serde_core-1.0.230.crate",
+        "sha256": "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28",
+        "dest": "cargo/vendor/serde_core-1.0.230"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"67dca2c9c51e58a4791a4b1ed58308b39c64224d349a935ab5039aa360942a48\", \"files\": {}}",
-        "dest": "cargo/vendor/serde_core-1.0.229",
+        "contents": "{\"package\": \"10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28\", \"files\": {}}",
+        "dest": "cargo/vendor/serde_core-1.0.230",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/serde_derive/serde_derive-1.0.229.crate",
-        "sha256": "e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348",
-        "dest": "cargo/vendor/serde_derive-1.0.229"
+        "url": "https://static.crates.io/crates/serde_derive/serde_derive-1.0.230.crate",
+        "sha256": "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e",
+        "dest": "cargo/vendor/serde_derive-1.0.230"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"e7a5d71263a5a7d47b41f6b3f06ba276f10cc18b0931f1799f710578e2309348\", \"files\": {}}",
-        "dest": "cargo/vendor/serde_derive-1.0.229",
+        "contents": "{\"package\": \"b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e\", \"files\": {}}",
+        "dest": "cargo/vendor/serde_derive-1.0.230",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -7078,7 +7078,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/dbus-settings-bindings-6ccc9fb/switcheroo-control\" \"cargo/vendor/switcheroo-control-zbus\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/dbus-settings-bindings-895b6a1/switcheroo-control\" \"cargo/vendor/switcheroo-control-zbus\""
         ]
     },
     {
@@ -7408,14 +7408,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/tokio/tokio-1.54.1.crate",
-        "sha256": "b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3",
-        "dest": "cargo/vendor/tokio-1.54.1"
+        "url": "https://static.crates.io/crates/tokio/tokio-1.54.2.crate",
+        "sha256": "f7702d3d4e86c25d85d951165f46c3ca888d603a63ed730268bec62f60d67312",
+        "dest": "cargo/vendor/tokio-1.54.2"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3\", \"files\": {}}",
-        "dest": "cargo/vendor/tokio-1.54.1",
+        "contents": "{\"package\": \"f7702d3d4e86c25d85d951165f46c3ca888d603a63ed730268bec62f60d67312\", \"files\": {}}",
+        "dest": "cargo/vendor/tokio-1.54.2",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -7564,27 +7564,27 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/tracing/tracing-0.1.44.crate",
-        "sha256": "63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100",
-        "dest": "cargo/vendor/tracing-0.1.44"
+        "url": "https://static.crates.io/crates/tracing/tracing-0.1.45.crate",
+        "sha256": "9261c4c33832b1ab2d4467efefbcb48b616461db0bc85dbbb398ef8058d71e77",
+        "dest": "cargo/vendor/tracing-0.1.45"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100\", \"files\": {}}",
-        "dest": "cargo/vendor/tracing-0.1.44",
+        "contents": "{\"package\": \"9261c4c33832b1ab2d4467efefbcb48b616461db0bc85dbbb398ef8058d71e77\", \"files\": {}}",
+        "dest": "cargo/vendor/tracing-0.1.45",
         "dest-filename": ".cargo-checksum.json"
     },
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/tracing-attributes/tracing-attributes-0.1.31.crate",
-        "sha256": "7490cfa5ec963746568740651ac6781f701c9c5ea257c58e057f3ba8cf69e8da",
-        "dest": "cargo/vendor/tracing-attributes-0.1.31"
+        "url": "https://static.crates.io/crates/tracing-attributes/tracing-attributes-0.1.32.crate",
+        "sha256": "a1bf18edb3c3149ac77584ae2b04ad490ff938f9acf35a61296cf105509fef64",
+        "dest": "cargo/vendor/tracing-attributes-0.1.32"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"7490cfa5ec963746568740651ac6781f701c9c5ea257c58e057f3ba8cf69e8da\", \"files\": {}}",
-        "dest": "cargo/vendor/tracing-attributes-0.1.31",
+        "contents": "{\"package\": \"a1bf18edb3c3149ac77584ae2b04ad490ff938f9acf35a61296cf105509fef64\", \"files\": {}}",
+        "dest": "cargo/vendor/tracing-attributes-0.1.32",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -7616,14 +7616,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/tracing-subscriber/tracing-subscriber-0.3.23.crate",
-        "sha256": "cb7f578e5945fb242538965c2d0b04418d38ec25c79d160cd279bf0731c8d319",
-        "dest": "cargo/vendor/tracing-subscriber-0.3.23"
+        "url": "https://static.crates.io/crates/tracing-subscriber/tracing-subscriber-0.3.24.crate",
+        "sha256": "9e98ad6ef3fc67ef03a0d0907ced80cb96de58862a9bcca4cb7b97405178c213",
+        "dest": "cargo/vendor/tracing-subscriber-0.3.24"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"cb7f578e5945fb242538965c2d0b04418d38ec25c79d160cd279bf0731c8d319\", \"files\": {}}",
-        "dest": "cargo/vendor/tracing-subscriber-0.3.23",
+        "contents": "{\"package\": \"9e98ad6ef3fc67ef03a0d0907ced80cb96de58862a9bcca4cb7b97405178c213\", \"files\": {}}",
+        "dest": "cargo/vendor/tracing-subscriber-0.3.24",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -9496,14 +9496,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/zbus/zbus-6.6.0.crate",
-        "sha256": "1e0ea2f1a9da0558d47969ca08a4bb5397aa0a2d1e700e599c72f2064b2c0abe",
-        "dest": "cargo/vendor/zbus-6.6.0"
+        "url": "https://static.crates.io/crates/zbus/zbus-6.7.0.crate",
+        "sha256": "2a8c461d636f331358562cc0c05910b6d63ab7303b60924a0700519c8897b12e",
+        "dest": "cargo/vendor/zbus-6.7.0"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"1e0ea2f1a9da0558d47969ca08a4bb5397aa0a2d1e700e599c72f2064b2c0abe\", \"files\": {}}",
-        "dest": "cargo/vendor/zbus-6.6.0",
+        "contents": "{\"package\": \"2a8c461d636f331358562cc0c05910b6d63ab7303b60924a0700519c8897b12e\", \"files\": {}}",
+        "dest": "cargo/vendor/zbus-6.7.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -9548,14 +9548,14 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/zbus_macros/zbus_macros-6.6.0.crate",
-        "sha256": "f6101224e3a5ff01f23f19510837e30aae926060869781b79f7b230203420c26",
-        "dest": "cargo/vendor/zbus_macros-6.6.0"
+        "url": "https://static.crates.io/crates/zbus_macros/zbus_macros-6.8.0.crate",
+        "sha256": "1dfa059ddc1df07102fa4990cce0fa04b784ed11da0633e4ef77b0fdf088b9e8",
+        "dest": "cargo/vendor/zbus_macros-6.8.0"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"f6101224e3a5ff01f23f19510837e30aae926060869781b79f7b230203420c26\", \"files\": {}}",
-        "dest": "cargo/vendor/zbus_macros-6.6.0",
+        "contents": "{\"package\": \"1dfa059ddc1df07102fa4990cce0fa04b784ed11da0633e4ef77b0fdf088b9e8\", \"files\": {}}",
+        "dest": "cargo/vendor/zbus_macros-6.8.0",
         "dest-filename": ".cargo-checksum.json"
     },
     {
@@ -9756,14 +9756,27 @@
     {
         "type": "archive",
         "archive-type": "tar-gzip",
-        "url": "https://static.crates.io/crates/zruntime/zruntime-0.2.2.crate",
-        "sha256": "23ef5ed7d628cdf0af82f93dfe03330a8e37383bf7422a1d3d6eb72326680be5",
-        "dest": "cargo/vendor/zruntime-0.2.2"
+        "url": "https://static.crates.io/crates/zocket/zocket-0.2.1.crate",
+        "sha256": "5c1011bb7a399425406a26c6f596feccb54832e0aa26faec7281561a5c514cc1",
+        "dest": "cargo/vendor/zocket-0.2.1"
     },
     {
         "type": "inline",
-        "contents": "{\"package\": \"23ef5ed7d628cdf0af82f93dfe03330a8e37383bf7422a1d3d6eb72326680be5\", \"files\": {}}",
-        "dest": "cargo/vendor/zruntime-0.2.2",
+        "contents": "{\"package\": \"5c1011bb7a399425406a26c6f596feccb54832e0aa26faec7281561a5c514cc1\", \"files\": {}}",
+        "dest": "cargo/vendor/zocket-0.2.1",
+        "dest-filename": ".cargo-checksum.json"
+    },
+    {
+        "type": "archive",
+        "archive-type": "tar-gzip",
+        "url": "https://static.crates.io/crates/zruntime/zruntime-0.2.5.crate",
+        "sha256": "48c0667dd8e1db295f4b839a567215743351653ab1668026f47bf8ebc848eb23",
+        "dest": "cargo/vendor/zruntime-0.2.5"
+    },
+    {
+        "type": "inline",
+        "contents": "{\"package\": \"48c0667dd8e1db295f4b839a567215743351653ab1668026f47bf8ebc848eb23\", \"files\": {}}",
+        "dest": "cargo/vendor/zruntime-0.2.5",
         "dest-filename": ".cargo-checksum.json"
     },
     {
